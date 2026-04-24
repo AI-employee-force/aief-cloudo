@@ -1,0 +1,31 @@
+{
+  "id": "cloudo",
+  "slug": "cloudo",
+  "name": "Cloudo",
+  "roleTitle": "Cloud Architect",
+  "version": "0.1.0",
+  "category": "infrastructure",
+  "status": "draft",
+  "description": "Cloudo is the AI Cloud Architect agent, designing cloud infrastructure, cost optimization, and multi-cloud strategies.",
+  "ownerTeam": "@AI-employee-force/agent-cloudo-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/cloudo",
+    "cli": "aief cloudo"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
